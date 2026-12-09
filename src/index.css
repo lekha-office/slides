@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+:root {
+  --kh-ivory: #F9F7F2;
+  --kh-navy: #161B45;
+  --kh-gold: #B6975B;
+  --kh-parchment: #ECE4D2;
+  --kh-white: #FFFFFF;
+  --kh-bronze: #8A6D3B;
+  --kh-slate: #333754;
+  --kh-soft-ivory: #F4F1EA;
+}
+
+@layer base {
+  html {
+    font-family: 'Hanuman', 'Noto Sans Khmer', sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-kh-display {
+    font-family: 'Kantumruy Pro', 'Noto Sans Khmer', sans-serif;
+  }
+
+  .font-kh-body {
+    font-family: 'Hanuman', 'Noto Sans Khmer', sans-serif;
+  }
+}
+
+.kh-heading {
+  font-family: 'Kantumruy Pro', 'Noto Sans Khmer', sans-serif;
+  line-height: 1.45;
+  text-wrap: balance;
+}
+
+.kh-body {
+  font-family: 'Hanuman', 'Noto Sans Khmer', sans-serif;
+  line-height: 1.78;
+}
+
+.kh-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle architectural shimmer sweep for cover reveal */
+@keyframes gold-shimmer {
+  0% {
+    transform: translateX(-140%) skewX(-18deg);
+  }
+  100% {
+    transform: translateX(240%) skewX(-18deg);
+  }
+}
+
+.animate-gold-shimmer {
+  animation: gold-shimmer 1.6s cubic-bezier(0.16, 1, 0.3, 1) 0.35s 1 both;
+}
+
+/* Custom sleek scrollbar for studio rails */
+.studio-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.studio-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.studio-scroll::-webkit-scrollbar-thumb {
+  background: rgba(22, 27, 69, 0.2);
+  border-radius: 9999px;
+}
+.studio-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(182, 151, 91, 0.6);
+}
+
+/* Clean 16:9 Print / PDF Export rules */
+@media print {
+  @page {
+    size: 13.333in 7.5in;
+    margin: 0;
+  }
+
+  html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #FFFFFF !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-deck-only {
+    display: block !important;
+  }
+
+  .print-slide-page {
+    width: 13.333in !important;
+    height: 7.5in !important;
+    page-break-after: always !important;
+    break-after: page !important;
+    overflow: hidden !important;
+    position: relative !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-gold-shimmer {
+    animation: none !important;
+  }
+}

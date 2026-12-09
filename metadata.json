@@ -1,0 +1,6 @@
+{
+  "name": "ស្លាយបង្រៀន AI — ស.ជ.រ.ម.",
+  "description": "កម្មវិធីបង្កើត និងបង្ហាញស្លាយបង្រៀន AI ជាភាសាខ្មែរសម្រាប់សាលាជាតិរដ្ឋបាលមូលដ្ឋាន (PWA) ជាមួយការទាញយកក្របសៀវភៅ Infographic និងរក្សាទុកជា PowerPoint (.pptx)។",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

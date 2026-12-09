@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="96" fill="#161B45" />
+  <rect x="34" y="34" width="444" height="444" rx="70" stroke="#B6975B" stroke-width="6" />
+  <rect x="52" y="52" width="408" height="408" rx="56" stroke="#B6975B" stroke-opacity="0.45" stroke-width="2" />
+  <!-- Architectural diagonal accent lines -->
+  <path d="M320 52 L460 192 M368 52 L460 144 M52 320 L192 460" stroke="#B6975B" stroke-opacity="0.22" stroke-width="3" />
+  <!-- Stylized open textbook & slide frame -->
+  <rect x="116" y="138" width="280" height="196" rx="14" fill="#F9F7F2" stroke="#B6975B" stroke-width="6" />
+  <!-- Gold L-brackets inside slide -->
+  <path d="M138 176 V158 H156 M356 158 H374 V176 M138 296 V314 H156 M356 314 H374 V296" stroke="#B6975B" stroke-width="4" stroke-linecap="square" />
+  <!-- AI emblem bars -->
+  <rect x="166" y="190" width="90" height="18" rx="4" fill="#161B45" />
+  <rect x="166" y="222" width="180" height="12" rx="4" fill="#B6975B" />
+  <rect x="166" y="248" width="142" height="12" rx="4" fill="#161B45" fill-opacity="0.6" />
+  <rect x="166" y="274" width="110" height="12" rx="4" fill="#161B45" fill-opacity="0.4" />
+  <!-- Bottom gold rule with hollow circle -->
+  <line x1="136" y1="382" x2="352" y2="382" stroke="#B6975B" stroke-width="5" />
+  <circle cx="366" cy="382" r="10" stroke="#B6975B" stroke-width="5" fill="#161B45" />
+</svg>
